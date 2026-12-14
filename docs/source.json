@@ -1,0 +1,25 @@
+{
+  "id": 22959140,
+  "title": "Sparse prime surgery in completely multiplicative sequences: Normality, rare-event realization and optimal repair",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.22959140",
+  "conceptdoi": "10.5281/zenodo.22959139",
+  "publication_date": "2026-09-25",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "sparse_prime_surgery_publication_sources.zip",
+      "url": "https://zenodo.org/api/records/22959140/files/sparse_prime_surgery_publication_sources.zip/content",
+      "size": 649272,
+      "checksum": "md5:a9715ad93df3b6bf79643142a8cabcd6",
+      "sha256": "53dfd3814aca6e63d481913c6884c1de87affb067b64c525883ae9f8cbc313f3"
+    },
+    {
+      "filename": "sparse_prime_surgery_en.pdf",
+      "url": "https://zenodo.org/api/records/22959140/files/sparse_prime_surgery_en.pdf/content",
+      "size": 716128,
+      "checksum": "md5:145b8984de9fc9f1d128c16a1d8b1120",
+      "sha256": "1f626f3f8b9db7663c1673451629b53067c29b2137494ff0ce8886b456af5f5f"
+    }
+  ]
+}

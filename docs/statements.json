@@ -1,0 +1,510 @@
+[
+  {
+    "env": "theorem",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 112,
+    "end": 114,
+    "labels": [
+      "thm:stability"
+    ],
+    "caption": "Known stability of normality",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 5,
+    "number": "Theorem 2.1",
+    "sha256": "37934f2565cb64687df405a5fc6ac7d5988177c7257aa4b58bebe286a1ee70c2"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 141,
+    "end": 156,
+    "labels": [
+      "lem:rankin",
+      "eq:rankin",
+      "eq:euler",
+      "eq:bad"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 6,
+    "number": "Lemma 2.2",
+    "sha256": "e5c6237f5d2f44c267e3fe790535f2018ed2fcbf0efbe087ba7ec82daa9f18d9"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 169,
+    "end": 171,
+    "labels": [
+      "lem:endpoint"
+    ],
+    "caption": "Private pivots at the endpoint",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 6,
+    "number": "Lemma 2.3",
+    "sha256": "e9607e47a56e4ff1bffdd60d5f7c6d5d594094c4086814eba04ea85ac258205c"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 185,
+    "end": 187,
+    "labels": [
+      "thm:giant"
+    ],
+    "caption": "Prescribed long words from every base",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 6,
+    "number": "Theorem 2.4",
+    "sha256": "5d6e05cdca6a9de640f4877ea670c0ee1231fc68ec1a3376709e7c3b5b2346a1"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 203,
+    "end": 209,
+    "labels": [
+      "lem:distributed",
+      "eq:greedycondition"
+    ],
+    "caption": "Private pivots across many blocks",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 7,
+    "number": "Lemma 2.5",
+    "sha256": "8258efa7641fab863e57e2927fa9dc3917ecc313f8df1fcbf9a7bd14524c9e5c"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 214,
+    "end": 226,
+    "labels": [
+      "thm:distributed"
+    ],
+    "caption": "Distributed excess intensity",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 7,
+    "number": "Theorem 2.6",
+    "sha256": "ce39becc77894f5b382b33b594484f001f4e31341922e46cc04049a5aaa933f0"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 244,
+    "end": 246,
+    "labels": [
+      "prop:class"
+    ],
+    "caption": "Relative Baire statements",
+    "refs": [
+      "thm:giant",
+      "thm:distributed"
+    ],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 8,
+    "number": "Proposition 2.7",
+    "sha256": "f1d0c943010f5a37daad356b33f886dfe744bc3f6f4f7e173c7bc6703d87d29e"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 292,
+    "end": 298,
+    "labels": [
+      "lem:rank",
+      "eq:wordbound"
+    ],
+    "caption": "Consequences of rank",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 9,
+    "number": "Lemma 3.1",
+    "sha256": "c5ae12bbbf001528ca09df95568072d21c2d0a069e4e60dfdae761d156f6d0c3"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 384,
+    "end": 392,
+    "labels": [
+      "prop:geometry"
+    ],
+    "caption": "Reservoir geometry",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 11,
+    "number": "Proposition 4.1",
+    "sha256": "677042e8199f4acf3041b1f90f0f1b2a9923a2aabe29e7617f481b12d1ef33f4"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 428,
+    "end": 436,
+    "labels": [
+      "lem:control"
+    ],
+    "caption": "Deterministic two-guard control",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 12,
+    "number": "Lemma 4.2",
+    "sha256": "ea992094677c2ffd836f73d99218e758de186038d91a9af821ca5fd9ff49fa51"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 462,
+    "end": 472,
+    "labels": [
+      "lem:weighted",
+      "eq:weighted"
+    ],
+    "caption": "Weighted search",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 13,
+    "number": "Lemma 4.3",
+    "sha256": "552fbf3016251d9af56f1dab81573e64f55111561b4d9c960ac8f1187e2e9fd7"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 477,
+    "end": 479,
+    "labels": [
+      "prop:available"
+    ],
+    "caption": "All finite marks are available",
+    "refs": [
+      "eq:twoguards"
+    ],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 14,
+    "number": "Proposition 4.4",
+    "sha256": "a9eedb7210ffb3a0e6470f1a874c7b2830d4b4ca4110cf4fcbcea7f4fcd8eff5"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 510,
+    "end": 517,
+    "labels": [
+      "thm:realization",
+      "eq:realization"
+    ],
+    "caption": "Marked realization",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 15,
+    "number": "Theorem 5.1",
+    "sha256": "595f5bf3cae428d8b9cadff5688cf781e58549a4a6c0d828366c1043f8723d20"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 521,
+    "end": 523,
+    "labels": [
+      "lem:periodic"
+    ],
+    "caption": "Periodic approximation with intensity",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 15,
+    "number": "Lemma 5.2",
+    "sha256": "b1a8222c6249b4dc77040728e3157b938ae589fa537bbd50c9b5b62e7b46b6f8"
+  },
+  {
+    "env": "corollary",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 557,
+    "end": 564,
+    "labels": [
+      "cor:counts"
+    ],
+    "caption": "Finite count vectors and first moments",
+    "refs": [
+      "thm:realization"
+    ],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 16,
+    "number": "Corollary 5.3",
+    "sha256": "4c4d45d5767197e4ffe9a6dbf200e30446a8420ca672cafde1712aa5fda5fd19"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 574,
+    "end": 576,
+    "labels": [
+      "prop:universal"
+    ],
+    "caption": "Compatibility and universality in a class",
+    "refs": [
+      "thm:realization"
+    ],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 17,
+    "number": "Proposition 5.4",
+    "sha256": "7baeb3cd119242ce866fda57e4f8847bd2356b6f08cef8842476e9d479410c1f"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 588,
+    "end": 605,
+    "labels": [
+      "prop:moments",
+      "eq:targetmoments",
+      "eq:localmomentlimit",
+      "eq:factoriallimit"
+    ],
+    "caption": "Moment-preserving realization",
+    "refs": [
+      "thm:realization",
+      "cor:counts",
+      "tab:dependencies"
+    ],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 17,
+    "number": "Proposition 5.5",
+    "sha256": "3e1b68a805057c74a2d471d4577810ce11c14eaa832a0d774dd2880a5f1e2ea3"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 651,
+    "end": 662,
+    "labels": [
+      "thm:projections"
+    ],
+    "caption": "Finite projections and finite dependence",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 19,
+    "number": "Theorem 6.1",
+    "sha256": "3f68277365b85c5dfb66748210e62936830d073543a15351eabe90706723cd1b"
+  },
+  {
+    "env": "corollary",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 740,
+    "end": 742,
+    "labels": [
+      "cor:arithprojection"
+    ],
+    "caption": "Arithmetic realization of finite indistinguishability",
+    "refs": [
+      "thm:realization",
+      "eq:delta",
+      "prop:moments"
+    ],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 22,
+    "number": "Corollary 6.2",
+    "sha256": "759dc3cc5d29fc20de40963369d4ec78da46a15ff5bafaacf0a9611fa748c2f7"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 762,
+    "end": 777,
+    "labels": [
+      "thm:cost",
+      "eq:optimalcost",
+      "eq:costlower",
+      "eq:costremainder"
+    ],
+    "caption": "Optimal cardinality",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 22,
+    "number": "Theorem 7.1",
+    "sha256": "6476599df65bd79c35e654a73e419fbf67699156bed746546643c22a56ffd904"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 784,
+    "end": 792,
+    "labels": [
+      "lem:columns",
+      "eq:union"
+    ],
+    "caption": "Column compression",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 23,
+    "number": "Lemma 7.2",
+    "sha256": "46e4c15918e712b71d424214d52ada38dc10524b916550375573853c13e6f229"
+  },
+  {
+    "env": "corollary",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 845,
+    "end": 855,
+    "labels": [
+      "cor:robust",
+      "eq:robust"
+    ],
+    "caption": "Robustness and deterministic motifs",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 24,
+    "number": "Corollary 7.3",
+    "sha256": "96b55bf63edec37d36dcfed3ae0964dcad8465d103962ebd11b26af33a2d4825"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 868,
+    "end": 891,
+    "labels": [
+      "thm:fine",
+      "eq:finelaw",
+      "eq:samebase1",
+      "eq:samebase2",
+      "eq:fixedcenter"
+    ],
+    "caption": "Lattice law and comparison on the same base",
+    "refs": [
+      "eq:finelaw"
+    ],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 25,
+    "number": "Theorem 8.1",
+    "sha256": "903b25dd8a28f7972b9f4ab6c55ab07e479cb61518bbbf667695e6104624f6e2"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 903,
+    "end": 909,
+    "labels": [
+      "lem:overlap",
+      "eq:overlapbound"
+    ],
+    "caption": "Overlap control",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 26,
+    "number": "Lemma 8.2",
+    "sha256": "c3313941ce73453d934495ff12b06823073ebd9a0693e818101fd918b86baf2e"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 933,
+    "end": 935,
+    "labels": [
+      "lem:anchor"
+    ],
+    "caption": "Left anchoring",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 26,
+    "number": "Lemma 8.3",
+    "sha256": "433ff75f5955ca288b05c95f1f333aaf3fd8bcd19be07e43feaf8fed012d6a54"
+  },
+  {
+    "env": "lemma",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 957,
+    "end": 968,
+    "labels": [
+      "lem:collective",
+      "eq:volumeratio"
+    ],
+    "caption": "Collective-column cost",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 27,
+    "number": "Lemma 8.4",
+    "sha256": "cc821431a00210564579a7d84b5dcdffb5619892b62907d7d3dc57c70f56bd10"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 998,
+    "end": 1009,
+    "labels": [
+      "thm:fixedcost",
+      "eq:fixedoptimal"
+    ],
+    "caption": "A fixed output at optimal first-order cost",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 28,
+    "number": "Theorem 9.1",
+    "sha256": "5a37116c6094cd39a2930f2711f3c9ece71c41f0925a1f737fd62286afaa9140"
+  },
+  {
+    "env": "theorem",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 1022,
+    "end": 1040,
+    "labels": [
+      "thm:oneprime",
+      "eq:sparse",
+      "eq:sparsegain"
+    ],
+    "caption": "Arbitrarily slow support growth with one new prime",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 29,
+    "number": "Theorem 9.2",
+    "sha256": "70caeba81193443a47bee034916bf022c6f30cf5ecb930d530582a1212b1849d"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 1059,
+    "end": 1066,
+    "labels": [
+      "prop:predictable"
+    ],
+    "caption": "Predictable flips preserve the product law",
+    "refs": [],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 30,
+    "number": "Proposition 10.1",
+    "sha256": "21db12c410814bf277fa92c6c88fc79236480ecfeff8957baa03c88b84bee857"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 1106,
+    "end": 1113,
+    "labels": [],
+    "caption": "Distributed insertion with all positive weights summable",
+    "refs": [
+      "thm:distributed"
+    ],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 31,
+    "number": "Proposition A.1",
+    "sha256": "a464188e3b70b5737c9d9995032d621b4cde70328210c5d69af77907157d526b"
+  },
+  {
+    "env": "proposition",
+    "source": "prime_surgery_publication/source/prime_surgery.tex",
+    "start": 1123,
+    "end": 1131,
+    "labels": [],
+    "caption": "Reversible single-threshold realization with all positive weights summable",
+    "refs": [
+      "thm:realization"
+    ],
+    "pdf": "sparse_prime_surgery_en.pdf",
+    "page": 31,
+    "number": "Proposition A.2",
+    "sha256": "c81f8d0b8817762d88749eff5987fa31786e9ba365dc074040fea2d081e8a401"
+  }
+]
