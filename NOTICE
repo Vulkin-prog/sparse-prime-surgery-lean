@@ -1,0 +1,12 @@
+Sparse prime surgery in completely multiplicative sequences: Normality, rare-event realization and optimal repair
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.22959140
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/tree/f891ac6f67b81e72327cc8dfdf5a9efa1ac7792c
+Namespace and imports changed. See docs/reuse.json for all 1 files.
+
+The software in this repository is distributed under Apache-2.0.

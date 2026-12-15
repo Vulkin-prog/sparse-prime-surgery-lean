@@ -1,0 +1,7 @@
+{
+  "SparseSurgery/Mertens.lean": {
+    "git_blob": "636bb3eb653fa6ee2dfcf1df7853bb5857af2d4d",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/blob/f891ac6f67b81e72327cc8dfdf5a9efa1ac7792c/ShiftedCofactor/Mertens.lean"
+  }
+}

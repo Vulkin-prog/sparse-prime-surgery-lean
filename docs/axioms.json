@@ -1,0 +1,3290 @@
+{
+  "SparseSurgery.Bits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "SparseSurgery.Budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Cheap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.DenseIn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Diverges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Fair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Fits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Intense": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.IsCauchy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Local": {
+    "axioms": [],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Normal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.OpenIn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Program": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Reachable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Recurrent": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Residual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Results.actions_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.all_cutoffs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.all_powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.appendix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.approximate_words": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.at_edge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.ball_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.base_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.beats_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.blocked_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.budget_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.burst_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.cap_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.cap_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.cap_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.capped": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.carry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.category": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.cheap_program": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.choose_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.complete": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.compression": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.constant_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.cost_above": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.count_starts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.diagonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.diagonal_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.diagonal_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.distributed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.divergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.dyadic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.edge_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.endpoint_euler": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.euler_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.event_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.eventually_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.family_normal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.feasible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.fits_deficit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.fits_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.fixed_d": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.flip_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.flip_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.flip_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.frontier": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.full_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.full_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.heavy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.height_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.implement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.in_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.law_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.length_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.letter_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.log_prime_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.long_words": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.many_starts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.mask_cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.mask_periodic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.mismatch_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.more_pivots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.normalized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.obs_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.original_pivots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.pack": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.pack_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.periodic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.place": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.power_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.power_euler": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.power_scarce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.predictable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.prescribed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.preserve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.private_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.program_many": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.quota_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.rad_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.rankin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.reach": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.repair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.repair_image": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.residual_excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.residual_words": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.root_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.same_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.scarce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.separable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.shifted_chebyshev": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.shifted_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.shorter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.simultaneous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.small_ball": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.small_mismatch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.square_part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.square_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.stability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.stays_fair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.supported_cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.tilt_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.tilted_exp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.translates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.triangular": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.triangular_bits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.unit_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.unit_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.unit_top": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Results.volume_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.Signs": {
+    "axioms": [],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Strategy": {
+    "axioms": [],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "SparseSurgery.Supported": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Vanishes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.Witness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.action": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.actions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.actions_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Compression.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.agree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mask.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.all_cutoffs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Fixed.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.all_powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Program.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.appendix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Critical.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.approximate_words": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mismatch.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.at_edge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Critical.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.atom": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.available": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.available_of_clean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Blocks.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.bad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.ball": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.ball_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Compression.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.baseScale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.base_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Fixed.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.beats_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.beginnings": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.blocked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.blocked_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cell.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.budget_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cost.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.budget_refl": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cost.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.budget_symm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cost.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.burst": {
+    "axioms": [],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.burst_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Windows.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cap_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Weighted.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cap_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Weighted.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cap_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Class.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cap_relax": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Schedules.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cap_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Weighted.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cap_symm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Class.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cap_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Weighted.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.capacity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.capped": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mask.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.carry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.category": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Baire.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.charge_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cost.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cheap_program": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Program.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.choose_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Volume.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.code_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Compression.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.codes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.complete": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Class.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.compression": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Compression.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.constant_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Program.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.continued": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Schedules.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cost_above": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cost.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.count_starts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Blocks.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Windows.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cutoff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.cutoff_fee": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Exponents.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.cutoff_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Exponents.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.decode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.decode_action": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Compression.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.deficit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.diagonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.diagonal_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.diagonal_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.diagonal_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.distributed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Weighted.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.divergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Poisson.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.domain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.dyadic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.edge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.edge_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Critical.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.endpoint_euler": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.errors": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.euler_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Euler.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.event_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Poisson.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.eventually_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Scales.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Critical.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.factor_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Compression.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.factor_witness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Compression.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.family": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.family_normal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Class.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.feasible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Reach.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.fee": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.fee_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Weighted.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.finiteOrbit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.finite_cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Schedules.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.first_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.fits_deficit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Critical.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.fits_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Critical.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.fixed_at": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.fixed_d": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Fixed.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.fixed_tilt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Fixed.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.flip_away": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.flip_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.flip_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mask.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.flip_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.flip_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.frontier": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cost.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.full_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Windows.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.full_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cost.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.good": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.half_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Euler.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.harmonicMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.harmonic_Ioc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.headBits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.heads_measurable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Predictable.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.heavy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Volume.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.height": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.height_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Scales.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.height_top": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Reach.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.implement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Reach.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.in_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cell.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.intense_local": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Windows.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.law_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Poisson.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.lengthAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.length_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.letter_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Compression.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.local_program": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Program.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.log_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.log_prime_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.log_prime_sum_nat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.long_words": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Stability.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.loss_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Triangular.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.many": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.many_starts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Blocks.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.mask_cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mask.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.mask_periodic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mask.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.mask_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mask.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.masks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Volume.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.mismatch_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mismatch.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.mismatches": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.more_pivots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Fixed.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.multiples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mismatch.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.normalized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Poisson.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.obs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.obs_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Normal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.obs_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Normal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.obs_sq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Normal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.observed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.occurs": {
+    "axioms": [],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.occurs_local": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Reach.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.one_sign": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SparseSurgery/Mask.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.orbit_inside": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Baire.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.original_pivots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Fixed.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.origins": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.output": {
+    "axioms": [],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.output_measurable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Predictable.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.pack": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Pack.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.pack_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Pack.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.pack_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Pack.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.periodic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Orthogonal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.place": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cell.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.poisson": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.poisson_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Poisson.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.power_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Exponents.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.power_euler": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Exponents.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.power_scarce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Exponents.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.power_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.predictable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Predictable.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.prescribed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Stability.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.preserve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Triangular.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.price_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cost.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.private_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Blocks.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.program_many": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Critical.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.published": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.quota": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.quota_grows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.quota_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.rad": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.rad_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.rad_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.rad_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.rad_rpow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Rankin.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.rad_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.rankin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Rankin.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.reach": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Reach.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.rejected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.rejected_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Blocks.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.repair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.repair_image": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.residual_excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Baire.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.residual_words": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Baire.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.room": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.root_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Rankin.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.root_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Rankin.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.same_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Predictable.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.scarce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.separable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Baire.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Class.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.shift_obs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Normal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.shifted_chebyshev": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.shifted_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Normal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.shorter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Critical.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.simultaneous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Schedules.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.site_charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Euler.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.sites": {
+    "axioms": [],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.slide": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.slide_ne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Normal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.small_ball": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Class.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.small_mismatch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mismatch.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.square_part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Rankin.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.square_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Orthogonal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.stability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Stability.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.stable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Stability.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.stays_fair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Predictable.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.strategy_measurable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Predictable.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.supported_cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Weighted.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.supported_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Weighted.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.tilt_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Scales.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.tilted_exp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Scales.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.translated_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Normal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.translates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Orthogonal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Cost.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.triangular": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Triangular.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.triangular_bits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Predictable.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.truncate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.tv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.unitScale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.unit_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Scales.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.unit_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Scales.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.unit_top": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Scales.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.volume": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.volume_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Volume.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.volume_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Volume.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.weight_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Mertens.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.weighted_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/Orthogonal.lean",
+    "kind": "theorem"
+  },
+  "SparseSurgery.window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  },
+  "SparseSurgery.wordMask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SparseSurgery/BasisData.lean",
+    "kind": "def"
+  }
+}

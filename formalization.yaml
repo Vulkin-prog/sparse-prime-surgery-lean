@@ -1,0 +1,77 @@
+version: v0.4
+project:
+  name: Sparse prime surgery at and beyond the critical scale
+  description: Stability at finite prime distance, longer prescribed words, reverse-order insertion,
+    excess intensity at the critical power exponent, relative category, column compression and predictable
+    flips.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.PR
+  - math.CO
+sources:
+- title: 'Sparse prime surgery in completely multiplicative sequences: Normality, rare-event realization
+    and optimal repair'
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.22959140
+  type: paper
+  relationship: formalizes
+  location: Section 2 and Proposition A.1, the combinatorial part of Lemma 7.2, Lemma 8.4 and Proposition
+    10.1.
+  note: Partial. The elementary programming branch is proved, including the power endpoint. The random-base
+    repair asymptotics, marked realizations and the separate finite-dependence construction are outside
+    this comparison.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Prove the elementary sparse intervention results with their exact endpoint and power
+      costs. Prove the local code bounds and equality of product laws under predictable flips.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: Checked against the source statements. See docs/findings.md for the explicit conventions and
+    limitations of the strengthened statements.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - The prime distance is given by sums of nonnegative charges. Equivalence to the uniform finite-test
+    form is explicit.
+  - The word theorem permits an unbounded improvement on every fixed multiple in the source. The original
+    ceiling and floor conventions are retained.
+  - The simultaneous reservation proof works backwards after forward placement. Only previously chosen
+    pivots are reserved.
+  - Ordinary normality is the cancellation of all nonempty finite products, with the origin shifted by
+    one. The empirical law uses every eligible integer origin.
+  - In the predictable-flip theorem a Boolean encodes a sign, and a fair input means uniform product
+    cylinders independent of all seed events.
+related_formalizations:
+- id: https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/tree/f891ac6f67b81e72327cc8dfdf5a9efa1ac7792c
+  relationship: adapts
+  note: 1 modules adapted. See docs/reuse.json for the precise file-level provenance.
