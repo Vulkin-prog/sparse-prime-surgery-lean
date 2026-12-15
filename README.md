@@ -10,6 +10,8 @@ A Lean 4 project for Brice Pouly's [paper on normality, rare-event realization a
 - [Shorter windows](SparseSurgery/Critical.lean) allow the equality **α = √(σ/2)** in Theorem 2.6, with a further gain in the deficit and a larger quota at every origin. The [actual count law](SparseSurgery/Poisson.lean) has total variation distance tending to one from Poisson(1), with mean tending to infinity.
 - [Relative category](SparseSurgery/Baire.lean), [finite compression](SparseSurgery/Compression.lean) and [predictable flips](SparseSurgery/Predictable.lean) have separate proofs.
 
+[Longer words and shorter windows](docs/longer-blocks.pdf) gives the argument in eight pages with links to [the proof revision](https://github.com/Vulkin-prog/sparse-prime-surgery-lean/tree/eb6af7d32783d83dc143730bbafc027b7b2b9806). The [TeX source](docs/longer-blocks.tex) is included.
+
 The [research log](docs/findings.md) identifies the changes, conventions and remaining obstacles. The [31 source statements](docs/concordance.md) and [source digests](docs/source.json) fix the edition.
 
 ## Reproduction

@@ -1,0 +1,309 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{2em}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{006D70}
+\definecolor{ink}{HTML}{193455}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,pdfauthor={Research note for Brice Pouly, drafted by OpenAI Codex},pdftitle={Longer words and shorter windows}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Sparse prime surgery}\fancyhead[R]{\small\color{sea}Deterministic insertion}
+\fancyfoot[C]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\setP}{\mathcal P}
+\newcommand{\lam}{\lambda}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ab}[1]{\left|#1\right|}
+\newcommand{\repo}{https://github.com/Vulkin-prog/sparse-prime-surgery-lean}
+\newcommand{\file}[1]{\href{\repo/blob/eb6af7d32783d83dc143730bbafc027b7b2b9806/SparseSurgery/#1.lean}{\texttt{#1}}}
+\newcommand{\lean}[1]{{\color{sea}\small\textsf{Lean.}}\enspace #1}
+\setlength{\parskip}{.26em}
+\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+
+\newcommand{\NN}{\mathbb N}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\primes}{\mathcal P}
+\newcommand{\doc}{\href{https://doi.org/10.5281/zenodo.22959140}{Pouly, \emph{Sparse prime surgery in completely multiplicative sequences}}}
+\newcommand{\Po}{\operatorname{Pois}}
+\begin{document}
+\begin{center}
+ {\Large\bfseries\color{ink} Longer words and shorter windows\par}
+ \medskip
+ {\small Research note for Brice Pouly \quad$\cdot$\quad Drafted by OpenAI Codex (GPT-6)}
+\end{center}
+
+\noindent A completely multiplicative sign sequence is specified by one sign at each prime. Can we alter a set of primes of arbitrarily small reciprocal weight and place a long prescribed word in the resulting sequence? How short can an observation window be if we want to see many long runs at \emph{every} origin?
+
+This note strengthens the deterministic results of Section~2 and Proposition~A.1 of \doc. For two such sequences put
+\[
+ d_\sigma(f,g)=\sum_{\substack{p\in\primes\\ f(p)\ne g(p)}}p^{-\sigma}.
+\]
+All logarithms are natural unless a base is indicated. At large integer scales $N$ set
+\begin{equation}\label{eq:h}
+ L=\log N,\quad J=\log L,\quad u=\sqrt{L/(2J)},\qquad
+ h=(J+\tfrac12\log J-7)u .
+\end{equation}
+In both assertions fix an arbitrary base $f$, a prefix through $T$, a budget $\ep>0$ and a sequence of lower bounds $B_i$. We obtain one $g$ agreeing with $f$ through $T$ and strictly increasing scales $N_i>B_i$. Normality is preserved in both directions.
+
+\begin{theorem}[Prescribed words]\label{thm:word}
+At unboundedly many eligible scales suppose we are given a sign word of length at most $M=\lfloor e^{h-u}\rfloor$. We can take $d_1(f,g)<\ep$ and find the corresponding word in $g$ inside $[N_i,2N_i]$ at each selected eligible scale.
+\end{theorem}
+
+The previous bound allowed a fixed multiple of $\lfloor e^{Ju}\rfloor$. The logarithm of the gain before rounding is $(\frac12\log J-8)u$, which tends to infinity.
+
+\begin{theorem}[Every origin]\label{thm:window}
+Fix $0<\sigma\le1$ and $c=\sqrt{\sigma}$. Suppose eventually $0\le a(L)\le ch-2u-4$. Set
+\[
+ \ell=\lfloor (L-a(L))/\log 2\rfloor,\qquad H=2^\ell,\qquad
+ q=\lfloor e^{u/8}\rfloor .
+\]
+We can take $d_\sigma(f,g)<\ep$ and dyadic $N_i$ so that every $H$-window in $[N_i,2N_i]$ contains at least $q$ runs of length at least $\ell$, each counted with its left guard. At a uniform origin the mean tends to infinity and the distance in total variation from $\Po(1)$ tends to one.
+\end{theorem}
+
+\noindent\lean{The main entry points are \file{Stability}, \file{Program}, \file{Critical} and \file{Poisson}. The linked files refer to the verified Lean revision.}
+
+\newpage
+\section{What small prime distance preserves}
+
+A sequence $f$ is normal when every nonempty finite set $A$ of distinct nonnegative shifts gives a sequence $F_A(n)=\prod_{a\in A} f(n+a)$ of ordinary mean zero, with $n$ starting at one. The permanence of this property under changes of finite reciprocal mass is known. Here is the quantitative mechanism used by the Lean proofs.
+
+\subsection*{Periodic weights}
+
+Fix a period $r\ge1$ and a periodic weight $b$ bounded by one. For fixed $K$ consider
+\[
+ W(n)=\sum_{j=0}^{K-1} F_A(n+jr).
+\]
+Each diagonal product in $W^2$ is one. Each off-diagonal product is the test attached to the symmetric difference of two distinct translates of $A$. This difference is nonempty, as can be seen from the smallest elements. Hence for large enough $N$,
+\[
+ \sum_{n=1}^N W(n)^2\le 2KN .
+\]
+Indeed, it suffices to make every off-diagonal sum at most $N/K$. The period lets us move each translate across the weight at an endpoint cost of at most $2jr$. Cauchy--Schwarz gives
+\[
+ \frac1N\left|\sum_{n=1}^N b(n)F_A(n)\right|
+ \le \sqrt{2/K}+\frac{(K-1)r}{N}.
+\]
+Keep $K$ fixed while letting $N$ tend to infinity, then let $K$ grow.
+
+\subsection*{Approximating an adaptive change}
+
+Let $S$ be the changed primes. Suppose $\sum_{p\in S}1/p<\infty$. Choose a finite $E\subset S$ with reciprocal tail below $\delta$. Replace $g(n)/f(n)$ by
+\[
+ v(n)=\prod_{p\in E}(-1)^{\min(t,\nu_p(n))}.
+\]
+It has period $\prod_{p\in E}p^t$. Up through $X$ the two can disagree only on multiples of primes in the tail or multiples of $p^t$ for $p\in E$. There are at most $X(\delta+|E|2^{-t})$ such sites. Only tail primes up through $X$ need be counted, so there is no infinite sum of endpoint errors.
+
+For the product of the translates take $X=N+\max A$. The sum changes by at most $2|A|X(\delta+|E|2^{-t})$. The periodic estimate applies to the product of the approximating weights. First choose $\delta$ small and then $t$ large. This proves the assertion for $g$ and interchanging the bases proves the converse. For $0<\sigma\le1$, finite $d_\sigma$ implies finite $d_1$.
+
+\noindent\lean{\file{Orthogonal} treats the translated products. \file{Mask}, \file{Mismatch} and \file{Stability} handle the period, the exceptional sites and the final limit.}
+
+\newpage
+\section{The supply of usable prime signs}
+
+Call a site defective if every prime occurring to odd exponent there is at most $Y$. Write $A(x,Y)$ for the number of defective positive integers at most $x$.
+
+\begin{lemma}\label{lem:rankin}
+For $Y>1$, $0<\eta\le1/2$ and $v=\eta\log Y$,
+\begin{align}
+ A(x,Y)&\le x^{1-\eta}\prod_{p\le Y}(1+p^{\eta-1}), \qquad x>0,\label{eq:rankin}\\
+ \log\prod_{p\le Y}(1+p^{\eta-1})&\le
+ \log\big(2(1+4\log Y)\big)+38\,e^v/v .\label{eq:euler}
+\end{align}
+\end{lemma}
+\begin{proof}
+Each defective integer is $dr^2$ with $d$ squarefree and supported on the primes through $Y$. The number of choices of $r$ for $d\le x$ is at most $(x/d)^{1/2}\le(x/d)^{1-\eta}$. Summing over $d$ gives \eqref{eq:rankin}.
+
+Give these squarefree products $d$ probability proportional to $1/d$. The expectation of $\log d$ is $\sum_{p\le Y}\log p/(p+1)\le 2\log Y$. Indeed, with $n=\lfloor Y\rfloor$ use $\nu_p(n!)\ge\lfloor n/p\rfloor\ge n/(2p)$ and $n!\le n^n$. At least half of the reciprocal mass therefore lies at $d\le Y^4$. Bounding this part by the ordinary harmonic sum gives
+\[
+ \prod_{p\le Y}(1+1/p)\le 2(1+4\log Y).
+\]
+The increase in the logarithm is bounded by $\sum_{p\le Y}(p^\eta-1)/p$. For $p\le\sqrt Y$ use $p^\eta-1\le\eta e^{v/2}\log p$. This part costs at most $2ve^{v/2}\le32e^v/v$, using $v^2e^{-v/2}\le16$.
+
+For larger primes use $\log p>\frac12\log Y$. The Chebyshev estimate $\vartheta(t)\le t\log4$ gives
+\[
+ \eta\sum_{p\le Y}\log p\,p^{\eta-1}\le(\log4)Y^\eta .
+\]
+For a direct induction at the integer $n$, add the nonnegative remainder
+$\eta(n\log4-\vartheta(n))(n+1)^{\eta-1}$ to the left. Use the decrease of $t^{\eta-1}$ and $\eta(n+1)^{\eta-1}\le(n+1)^\eta-n^\eta$ in the induction step. The larger primes cost at most $2(\log4)e^v/v\le6e^v/v$, as required.
+\end{proof}
+
+\noindent\lean{\file{Rankin} counts the square roots. \file{Mertens}, \file{Chebyshev} and \file{Euler} prove the product estimates with finite sums.}
+
+\newpage
+\section{A second term in the logarithm of the length}
+
+The same tilt works for a word and for many insertions. Keep the notation of \eqref{eq:h}. For the explicit estimates take $J\ge480000$, $\log J\ge16$. These intentionally large bounds serve only to make the inequalities uniform.
+
+\subsection*{Cost of the tilt}
+
+For $c>0$ set $\eta=ch/L$ and $Y=e^{h/c}$. The tilt parameter $v=h^2/L$ is independent of $c$. The identities $L=2Ju^2=e^J$ give
+\[
+ 100J\le u,\quad (J+1)u\le h\le 2Ju,\qquad
+ J\le 2v\le J+\log J-13,\quad e^v\le Ju/150 .
+\]
+For the first bound keep the term $J^4/24$ in $e^J$. For the third, expand $2v$ and use $(\frac12\log J-7)^2\le J$. For the last use $e^{(J+\log J)/2}=\sqrt{2}Ju$.
+
+Suppose $2c\le u$ and $-\log\min(c,1)\le u/4$, as holds eventually for any fixed $c>0$. Then $\eta\le1/2$. The first term on the right in \eqref{eq:euler} is at most $u/10-\log\min(c,1)$ by $2h\le L$. The second is at most $76u/150$. Thus
+\[
+ \log\prod_{p\le Y}(1+p^{\eta-1})
+ \le 2u/3-\log\min(c,1),\qquad
+ A(4N,Y)\le N e^{-ch+u}.
+\]
+For $c=1$ we have the more precise estimate
+\begin{equation}\label{eq:scarce}
+ M A(2N,e^h)\le 2N e^{-u/3}\le N e^{-u/4}.
+\end{equation}
+
+\subsection*{Consequences for a fixed scale}
+
+With $S=\sqrt{LJ}$ and a fixed $d>0$, choose $c=1/(\sqrt2 d)$. Then $h/c\ge dS$, and $ch\ge S/(2d)+2u$ eventually. Monotonicity gives
+\[
+ A(4N,e^{dS})\le N\exp\big(-S/(2d)-u\big).
+\]
+For a word of length $m\le M$ consider starts in $[N,N+\lfloor N/2\rfloor]$. At most $mA(2N,e^h)$ starts meet a defective site. By \eqref{eq:scarce} more than $N/4$ starts remain. Each usable site has a prime above $e^h$, larger also than $mL^2$ since $2J\le u$. Such a prime divides no second site of the word.
+
+\noindent\lean{\file{Scales}, \file{Endpoint} and \file{Exponents} contain the numerical bounds. See \file{Blocks} and \file{Fixed} for the start count and the original rounding.}
+
+\newpage
+\section{Forward placement and reverse repair}
+
+The local operation is to choose one pivot $p$ of odd valuation at a defective \emph{letter}, meaning a position where the current sign differs from the target. The site itself must be usable. Reversing the sign at $p$ then corrects the letter. Provided $p$ divides no other site of the word, this operation preserves all other letters.
+
+\subsection*{One word and a single output}
+
+The preceding section gives at least one usable block for every sufficiently large eligible scale. The operation costs at most $M e^{-h}\le e^{-u}$ in reciprocal weight. It preserves any prefix below the chosen prime threshold. At step $i\ge0$ take an eligible $N_i$ larger than $B_i$ and all preceding scales. Choose it large enough that $e^{h}$ exceeds $T$ and twice every preceding scale, and $e^{-u}<\ep\,2^{-i-2}$.
+
+Each positive integer eventually has a fixed sign. The limiting function is completely multiplicative since the three values at $a,b,ab$ eventually agree with a common stage. For any finite set of primes, sum the triangle inequality up to a stage at which all its signs are fixed. The result is at most $\ep/2$. Taking the supremum over finite sets gives $d_1(f,g)\le\ep/2$. Each word remains in its block. This proves Theorem~\ref{thm:word}.
+
+\begin{lemma}[Several cells]\label{lem:cells}
+Let $K\ge1$ cells, each of $D$ consecutive integers, lie in $[1,2N]$. Give each a word of length $1\le m\le D$. If $Y>m$ and
+\begin{equation}\label{eq:cells}
+ mA(2N,Y)+m^2(K-1)(D/Y+1)<D-m+1,
+\end{equation}
+then all requests can be met with at most $Km$ prime changes above $Y$. The $d_\sigma$ expenditure is at most $KmY^{-\sigma}$ for every $\sigma\ge0$.
+\end{lemma}
+
+\begin{proof}
+Visit the cells in order. In each earlier cell one pivot per position of its word was reserved. For the new cell there are $D-m+1$ possible starts. At most $mA(2N,Y)$ meet a defective site. Each of at most $(K-1)m$ reserved primes rules out at most $m(D/Y+1)$ starts, by counting its multiples in this cell. Choose a remaining start and reserve one large pivot per position.
+
+Now visit the cells in reverse order. At each visit compute the discrepancies using the current signs. Correct exactly those positions. The pivots are private within the word. All previously repaired words avoided the primes of this cell when placed, so they survive. Summing the individual costs proves the claim.
+\end{proof}
+
+\noindent\lean{\file{Surgery}, \file{Reach} and \file{Diagonal} implement the first argument. \file{Cell}, \file{Triangular} and \file{Weighted} give the second, including overlapping cells when \eqref{eq:cells} permits them.}
+
+\newpage
+\section{Fitting a program into every window}
+
+We prove Theorem~\ref{thm:window}. Put $Y=e^{h/c}$ as before and set
+\[
+ U=e^{u/4},\qquad V=e^{ch-2u}.
+\]
+Here $0<c\le1$ is fixed. For large $N$ we have the four inequalities
+\begin{align}
+ 8UV A(2N,Y)&\le N,&
+ 8VU^2&\le Y, \label{eq:room}\\
+ 8V^2U^2&\le N,& VU Y^{-c^2}&\le e^{-u}. \label{eq:cost}
+\end{align}
+For the first, insert $A(2N,Y)\le Ne^{-ch+u}$ to obtain $8Ne^{-3u/4}$. In the second and third use $ch\le h/c$ and $2ch\le L$, respectively. In the last the term $ch$ cancels exactly and the product is $e^{-7u/4}$.
+
+\subsection*{Rounding and guards}
+
+Let $D=H/2$ and $K=\lfloor(N+1)/D\rfloor$. Since $a=a(L)$ satisfies $0\le a\le ch-2u-4$, the integer $\ell$ is eventually positive and
+\[
+ H\le N,\qquad D\ge Ne^{-a}/4,\qquad DV\ge N+1,\qquad K\le V .
+\]
+In each full $D$-cell starting at $N+iD$, $0\le i<K$, prescribe the word
+\[
+  -\big(+^\ell-\big)^q,\qquad m=1+q(\ell+1).
+\]
+The initial minus is a guard. Since $\ell\le 2L$ and $2L+2\le e^{u/8}$, we get $m\le U$.
+
+\subsection*{Three losses}
+
+We have $V\ge1$ and $D\ge N/V$. Equations~\eqref{eq:room}--\eqref{eq:cost} give $m\le D/8$, $m<Y$, and
+\[
+ \begin{aligned}
+ m A(2N,Y)&\le N/(8V)\le D/8,\\
+ m^2(K-1)D/Y&\le U^2VD/Y\le D/8,\\
+ m^2(K-1)&\le U^2V\le N/(8V)\le D/8 .
+ \end{aligned}
+\]
+The strict inequality \eqref{eq:cells} follows. Lemma~\ref{lem:cells} therefore installs all the words at a total power cost at most $VU Y^{-c^2}\le e^{-u}$. Since $Y$ tends to infinity, we may preserve any prescribed prefix.
+
+\noindent\lean{\file{Exponents} proves the four inequalities, \file{Dyadic} checks the floors and \file{Pack} verifies the strict loss condition.}
+
+\newpage
+\section{Actual counts and the end of the range}
+
+For a window $[x,x+H-1]$ count starts $n$ with
+\[
+ x+1\le n\le x+H-\ell,\qquad
+ g(n-1)\ne g(n)=g(n+1)=\cdots=g(n+\ell-1).
+\]
+Write $Z(x)$ for this count. There is no restriction on the next letter.
+
+\subsection*{All origins, including the last}
+
+Take $N\le x\le2N+1-H$. The cell with index $i=\lfloor(x-N)/D\rfloor+1$ starts strictly after $x$ and no later than $x+D$. Its exclusive upper endpoint is at most $x+2D=x+H\le2N+1$, so it belongs to the $K$ full cells. Its prescribed word alone supplies $q$ distinct starts with guards. Thus $Z(x)\ge q$ throughout the origin set.
+
+Select dyadic $N_i$ by the preceding prefix and geometric budget argument, now with weight exponent $\sigma$. Take the uniform law on the eligible integer origins at each selected scale and denote the resulting count law by $\mu_i$. The bound holds even if the window contains further long runs. In particular,
+\[
+ \E_{\mu_i} Z\ge q,\qquad
+ 1\ge d_{\rm TV}(\mu_i,\Po(1))
+ \ge \sum_{k=0}^{q-1}\frac{e^{-1}}{k!}.
+\]
+The test set for the lower bound is $\{0,\ldots,q-1\}$. The displayed sum tends to one. The mean tends to infinity as $q\to\infty$. This completes the proof.
+
+\subsection*{The former strict endpoint}
+
+For a fixed $c>0$ the margin at the critical value is
+\[
+ (ch-2u-4)-cJu
+ =\big(c(\tfrac12\log J-7)-2\big)u-4 .
+\]
+It eventually exceeds $u$. Since $cJu=\sqrt{\sigma/2}\sqrt{LJ}$, all $a(L)=\alpha\sqrt{LJ}$ with $0\le\alpha\le\sqrt{\sigma/2}$ are included. Taking the upper bound $a(L)=ch-2u-4$ itself gives a window at most $2e^{-u}$ times the rounded critical window. Moreover $q\ge\lfloor L\rfloor$.
+
+This calculation does not establish optimality of the leading coefficient. For instance, a placement procedure needing fewer disjoint cells or fewer private pivots might have different losses. The guaranteed lengths and quotas in this note are simultaneous lower bounds.
+
+\noindent\lean{\file{Windows} covers every origin. \file{Poisson} uses the supremum over all count events for total variation. \file{Critical} checks the enlarged range.}
+
+\newpage
+\section{One output with all positive weights summable}
+
+\begin{theorem}\label{thm:all}
+Suppose that, for each $c\in(0,1]$, eventually
+$0\le a(L)\le ch-2u-4$, with the threshold allowed to depend on $c$. Then one can achieve the window conclusions of Theorem~\ref{thm:window} with $d_1(f,g)<\ep$ and
+\[
+ d_\tau(f,g)<\infty \qquad\text{for every }\tau>0.
+\]
+This holds, in particular, for $a(L)=L^d$ with any fixed $d\le1/2$.
+\end{theorem}
+
+\begin{proof}
+Use exponent $\sigma_i=1/(i+1)$ at step $i\ge0$. At that step take $c=\sqrt{\sigma_i}$ and choose a sufficiently large dyadic scale meeting the prescribed lower bound and preserving all earlier prefixes. Pay less than $\ep\,2^{-i-2}$ at exponent $\sigma_i$. The reciprocal cost is at most the same amount since $\sigma_i\le1$.
+
+Fix any $\tau>0$. The finitely many stages with $\sigma_i>\tau$ affect only finitely many primes. Every subsequent stage costs at most $\ep\,2^{-i-2}$ at exponent $\tau$. Again testing on finite sets of primes and passing to the limit proves finiteness. The chosen scales and output were independent of $\tau$.
+
+Finally $L^d\le\sqrt L$ for $L\ge1$ and $d\le1/2$. For each fixed $c>0$, $cJu/\sqrt L=c\sqrt{J/2}$ tends to infinity, and the margin in the preceding section is eventually positive.
+\end{proof}
+
+\subsection*{What is generic in a fixed component?}
+
+Within the component at finite $d_\sigma$ from a base, a sufficiently small ball fixes any finite prefix. Cauchy sequences therefore have pointwise limits and finite tests pass to the limit, proving completeness. Truncating the changed primes to finite sets gives a countable dense family. For a fixed local success test, take the union of its success sets over scales larger than $j$. Each union is open by the prefix observation and dense by arbitrarily cheap insertion. Intersect over $j$ to obtain the recurrence property. This applies to the prescribed words in $d_1$ and to each admissible deficit in the corresponding fixed $d_\sigma$.
+
+\noindent\lean{\file{Schedules} and \file{Program} implement the varying exponent. \file{Class} and \file{Baire} treat the component. No assertion here identifies the full marked law or solves the random optimal repair problem.}
+
+\medskip
+\noindent{\footnotesize Mathematical text adapted from Brice Pouly, \href{https://doi.org/10.5281/zenodo.22959140}{Zenodo 22959140}, under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Modified bounds and proofs as indicated above.}
+\end{document}
